@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #0b0b0b, #1a0b2d);
+    color: #e0e0e0;
+    scroll-behavior: smooth;
+    margin: 0;
+}
+
+nav{
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(18,12,32,0.8);
+    border-bottom: 1px solid #9b59b6;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    margin-left: 20px;
+}
+
+nav li{
+    margin: 0 10px;
+}
+
+nav a{
+    color: #e0e0e0;
+    text-decoration: none;
+    transition: 0.3s;
+    margin-left: 20px;
+}
+
+.hero{
+    text-align: center;
+    padding: 90px 20px;
+    position: relative;
+
+    
+}
+
+.card{
+    background: #1f0d2b;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0px 20px rgba(155,89,182,0.5);
+}
+
+#darkModeBtn{
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+header{
+    color: white;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #0b0b0b, #1a0b2d);
+}    
+
+.pic{
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #9b59b6;
+    margin-bottom: 20px;
+}
+
+section{
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.skill-box{
+    display: inline-block;
+    background: #9b59b6;
+    color: #fff;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.projects-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project-card{
+    background: #2b123f;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: #e0e0e0;
+    margin-bottom: 10px;
+}
+
+.project-card:hover{
+    transform:scale(1.05);
+}
+
+.project-card h3{
+    padding: 10px;
+    color: #9b59b6;
+}
+
+footer{
+    text-align: center;
+    background: rgba(18,12,32,0.8);
+    color: white;
+    padding: 15px;
+}
+
+.close{
+    float: right;
+    cursor: pointer;
+}
+
+.contact-list{
+    display:flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #2b123f;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #9b59b6;
+}
+
+.contact-item{
+    color: #9b59b6;
+    text-decoration: none;
+}
+
+.contact-item a:hover{
+    text-decoration: underline;
+}
+
+.icon{
+    font-size: 20px;
+}

@@ -1,0 +1,306 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #e0f7fa, #fce4ec);
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* NAV */
+nav {
+  background: #222;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff80ab;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* HOME */
+#home {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#home h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+/* TEAM */
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 250px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #ff4081;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #c2185b;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* =========================
+   MEMBER PROFILE PAGE
+========================= */
+
+.profile-page {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.profile-card {
+  background: transparent;
+  max-width: 800px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 0px;
+  box-shadow: none;
+  animation: slideUp 0.8s ease;
+}
+
+/* FLEX LAYOUT */
+.profile-content {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+/* LEFT SIDE - PHOTO */
+.profile-left {
+  flex: 1;
+  text-align: center;
+}
+
+.profile-img {
+  width: 200px;
+  height: 300px;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 5px solid transparent;
+}
+
+/* RIGHT SIDE - DETAILS */
+.profile-right {
+  flex: 2;
+}
+
+.profile-right h1 {
+  font-size: 2.2rem;
+  color: #c2185b;
+  margin-bottom: 15px;
+}
+
+.profile-right p {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+
+.profile-right strong {
+  color: #333;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 22px;
+  border-radius: 25px;
+  background: #ff4081;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.back-btn:hover {
+  background: #c2185b;
+  transform: translateY(-2px);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .profile-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-left .profile-img {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+/* ANIMATION */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   POWERPUFF DECORATIONS
+========================= */
+
+.profile-page {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Common style */
+.powerpuff {
+  position: absolute;
+  width: 120px;
+  opacity: 0.9;
+  animation: float 6s ease-in-out infinite;
+  pointer-events: none; /* decoration only */
+}
+
+/* Individual positioning */
+.powerpuff.blossom {
+  top: 15%;
+  left: 25%;
+  animation-delay: 0s;
+  position: fixed;
+}
+
+.powerpuff.bubbles {
+  top: 10%;
+  left: 25%;
+  animation-delay: 1.5s;
+}
+
+.powerpuff.buttercup {
+  top: 10%;
+  left: 25%;
+  animation-delay: 3s;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Smaller on mobile */
+@media (max-width: 768px) {
+  .powerpuff {
+    width: 80px;
+    opacity: 0.7;
+  }
+
+  .powerpuff.buttercup {
+    display: none; /* avoid clutter */
+  }
+}
+
+/* CONTACT SECTION */
+.contact {
+  margin-top: 40px;
+  text-align: center;
+  justify-content: center;
+}
+
+.contact h3 {
+  margin-bottom: 10px;
+  color: #ff4081;
+  font-size: 1.2rem;
+}
+
+.contact p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+.contact a {
+  color: #c2185b;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.contact a:hover {
+  color: #ff80ab;
+  text-decoration: underline;
+}
+
+/* Make contact section responsive */
+@media (max-width: 768px) {
+  .contact {
+    text-align: center;
+  }
+}
